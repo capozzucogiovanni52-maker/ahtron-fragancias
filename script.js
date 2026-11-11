@@ -106,7 +106,7 @@ const perfumes = [
         nombre: "Club de Nuit Urban Man Elixir EDP",
         marca: "Armaf",
         botellaNombre: "105ml",
-        price: 82000,
+        price: 86000,
         decant5: 8500,
         decant10: 17000,
         imagen: "img/perfumes/armaf_cdn_urbanelixir.jpg",
